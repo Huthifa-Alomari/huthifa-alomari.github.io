@@ -388,3 +388,11 @@ footer.site-foot .container {
   .hero-photo { max-width: 220px; }
   .skills-list { columns: 1; }
 }
+
+/* ---------- Contact form status ---------- */
+.botcheck { display: none; }
+.form-status { margin: 14px 0 0; font-size: 14px; min-height: 20px; }
+.form-status.pending { color: var(--ink-soft); }
+.form-status.ok { color: #2F6B3F; }
+.form-status.error { color: var(--accent-warm); }
+.submit-btn:disabled { opacity: 0.6; cursor: wait; }

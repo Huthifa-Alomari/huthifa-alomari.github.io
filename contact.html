@@ -29,12 +29,17 @@
     <div class="page-head">
       <p class="eyebrow">Get in touch</p>
       <h1>Send me a message</h1>
-      <p>Fill in the fields below and press Submit. Your email app will open with the
-        message ready to send to <a href="mailto:huthifaalomari63@gmail.com">huthifaalomari63@gmail.com</a>.</p>
+      <p>Fill in the fields below and press Submit, and your message goes straight to my inbox.
+        You can also email me at <a href="mailto:huthifaalomari63@gmail.com">huthifaalomari63@gmail.com</a>.</p>
     </div>
 
     <div class="form-wrap">
       <form id="contact-form" class="form-grid" novalidate>
+        <input type="hidden" name="access_key" value="fd25c0e9-905d-4ab3-8f16-7902edc0cd16">
+        <input type="hidden" name="subject" value="New message from your portfolio">
+        <input type="hidden" name="from_name" value="Portfolio contact form">
+        <!-- Spam trap: people never see or tick this box, bots often do -->
+        <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
 
         <div class="field" id="field-name">
           <label for="fullname">Full name <span class="req">*</span></label>
@@ -61,6 +66,7 @@
         </div>
 
         <button type="submit" class="submit-btn">Submit</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
 
