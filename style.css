@@ -396,3 +396,36 @@ footer.site-foot .container {
 .form-status.ok { color: #2F6B3F; }
 .form-status.error { color: var(--accent-warm); }
 .submit-btn:disabled { opacity: 0.6; cursor: wait; }
+
+/* ---------- Technical skills (grouped) ---------- */
+.skill-group + .skill-group { margin-top: 22px; }
+.skill-group h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0; padding: 0;
+}
+.skill-tags a {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  transition: border-color .15s, color .15s;
+}
+.skill-tags a:hover { border-color: var(--accent); color: var(--accent); }
